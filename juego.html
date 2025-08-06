@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Encuentra las flores mágicas</title>
+  <link rel="stylesheet" href="juego.css">
+</head>
+
+<body>
+
+  <h1>Encuentra las 3 flores mágicas 🌸</h1>
+  <p>Haz clic en las flores para descubrir la sorpresa...</p>
+
+  <div class="juego-container" id="juego-container"></div>
+
+  <div id="mensaje" class="mensaje"></div>
+  <div id="mensaje-final" class="mensaje-final hidden">
+    🎉 ¡Lo lograste, mi cielo! Aquí está lo que te he querido decir desde hace mucho tiempo:
+    <p class="sorpresa">"Gracias por ser tan dulce y linda conmigo. Te quiero mucho y no sabes las ganas que tengo para
+      compartir mas tiempo a tu lado
+      por eso mismo queria decirte, ¿Puedo ser tu novio? 💖"</p>
+    <div class="botones-respuesta">
+      <button id="btn-si">Sí</button>
+      <button id="btn-no">Si</button>
+    </div>
+
+    <div id="popup-mensaje" class="popup hidden">
+      <div class="popup-contenido">
+        <span id="cerrar-popup" class="cerrar">&times;</span>
+        <p id="popup-texto"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="juego.js"></script>
+</body>
+
+</html>

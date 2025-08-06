@@ -1,0 +1,145 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(120deg, #ffeef2, #f9f4f8);
+  color: #333;
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  font-size: 28px;
+  color: #8e44ad;
+}
+
+.juego-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+.flor {
+  width: 100px;
+  height: 100px;
+  background-image: url("Img/lirio_juego.png");
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.flor:hover {
+  transform: scale(1.1);
+}
+
+.mensaje {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #d35400;
+}
+
+.mensaje-final {
+  margin-top: 30px;
+  font-size: 22px;
+  color: #2e7d32;
+  background-color: #e0ffe6;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.sorpresa {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+.botones-respuesta {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.botones-respuesta button {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #8e44ad;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.botones-respuesta button:hover {
+  background-color: #a569bd;
+  transform: scale(1.05);
+}
+
+.respuesta-extra {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #444;
+}
+
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.popup-contenido {
+  background-color: white;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 400px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  font-size: 18px;
+  color: #333;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.cerrar {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  color: #888;
+  cursor: pointer;
+}
+
+.cerrar:hover {
+  color: #000;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
